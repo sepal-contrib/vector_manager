@@ -74,7 +74,7 @@ def set_grid(aoi, grid_batch, grid_name, output):
         batch.append(batch_id)
         x.append(ix + x_offset)
         y.append(iy + y_offset)
-        names.append(f"L15-{x[-1]:4d}E-{y[-1]:4d}N.tif")
+        names.append(f"L15-{x[-1]:04d}E-{y[-1]:04d}N.tif")
         squares.append(
             sg.box(
                 lon_filter[ix], lat_filter[iy], lon_filter[ix + 1], lat_filter[iy + 1]
